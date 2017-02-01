@@ -18,6 +18,17 @@ Spark Actions used are: Collect by and saveAsTextFile
 We provide a text file as input to the scala program.Below are the screen shots 
 
 The input text file:
-https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab2/Documentation/Screen%20Shots/Input.png
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab2/Documentation/Screen%20Shots/Input.png)
 
+Scala programming running on console:
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab2/Documentation/Screen%20Shots/Execution%20on%20console.png)
+
+Results displayed on console:
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab2/Documentation/Screen%20Shots/Results_Running.png)
+
+Successful execution of the program.
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab2/Documentation/Screen%20Shots/Successful_run.png)
+
+Out put of the filtered words:
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab2/Documentation/Screen%20Shots/Output.png) 
 
