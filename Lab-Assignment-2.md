@@ -32,3 +32,5 @@ Successful execution of the program.
 Out put of the filtered words:
 ![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab2/Documentation/Screen%20Shots/Output.png) 
 
+The overall architecture of MapReduce framework is below:
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab2/Documentation/Screen%20Shots/Mapreduce%20Architecture.PNG) 
