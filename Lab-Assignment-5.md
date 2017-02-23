@@ -1,6 +1,6 @@
                                                 # Lab Assignment 5
 
-Solution 1:
+## **Solution 1:**
 
 Spark program for Machine Learning task to class images based on categories. Here we used Random forest tree method classification algorithm.
 
@@ -21,7 +21,7 @@ Due to noise in the data set images, some times it does not predict correctly.
 ![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Wrong%20predict.PNG)
 
 
-Solution 2:
+## **Solution 2:**  Spark client web application for image prediction
 
 Created a client application using Spark API, to predict the images from data set.
 
@@ -41,7 +41,7 @@ Whereas Digit 4 is predicted as zero
 
 
 
-Solution 3:
+## **Solution 3:** Google Conversation app through API.AI
 
 I have created a google conversation app for movie suggestion using API.AI and deployed on Google projects.
 
