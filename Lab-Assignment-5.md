@@ -41,3 +41,33 @@ Whereas Digit 4 is predicted as zero
 
 
 
+Solution 3:
+
+I have created a google conversation app for movie suggestion using API.AI and deployed on Google projects.
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Creating%20Intent.png)
+
+For the Intent created, several entities are created as shown below 
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/List%20of%20Entities.png)
+
+Entity of Actors consist of as below,
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Actor%20Entities.png)
+
+We enable actions API on google project and on Integrations tab and then we register our app with unique name and project ID
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Enabling%20Action%20API.png)
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Register.png)
+
+Once we deploy our application, it will be listed as under review.
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Deploying.png)
+
+I have tried for following basic questions:
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Question%201.png)
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Question%202.png)
+
+
+
