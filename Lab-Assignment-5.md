@@ -21,3 +21,23 @@ Due to noise in the data set images, some times it does not predict correctly.
 ![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Wrong%20predict.PNG)
 
 
+Solution 2:
+
+Created a client application using Spark API, to predict the images from data set.
+
+Below are the screen shots:
+
+Digit 1 is predicted correctly
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/one.png)
+
+Digit 0 is predicted
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/Zero.png)
+
+Whereas Digit 4 is predicted as zero
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%205/Documentation/Screenshots/four_error.png)
+
+
+
