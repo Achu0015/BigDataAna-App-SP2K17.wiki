@@ -45,3 +45,8 @@ Then once we click the arrow button at down of the page, we will be prompted to 
 ![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%206/Documentation/Clarify2.png)
 
 
+### Image classification/object detection using Clarifei API https://www.clarifai.com/api
+
+The Spark application for Image classification is done, designed the app with buttons and screens, but I'm gettong some errors with gradle, so unable to this.
+
+The source code is placed in this path[Source code for Android app](https://github.com/Achu0015/BigDataAna-App-SP2K17/tree/master/Lab%206/Source/Spark_Android)
