@@ -28,4 +28,20 @@ The accuracy for the features extracted using Random Forest Tree and Decision Tr
 
 ![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%206/Documentation/Accuracy_DT.PNG)
 
+## Solution 2
+
+Image classification/object detection using Clarifei API 
+
+I have created an Android application which enables to detect the image and give characteristics using Clarify API
+
+Below are the screen shots:
+
+Once the app is installed, the page opens  
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%206/Documentation/Clarify1.png)
+
+Then once we click the arrow button at down of the page, we will be prompted to select the object, once we select the image the attributes will be labelled as shown
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%206/Documentation/Clarify2.png)
+
 
