@@ -1,6 +1,27 @@
                                                  # Lab Assignment 8
 
-## OBJECTIVE:
+
+## Solution 1:
+
+Tensorflow program using Softmax classification for Caltech 101 data set of images. Along with this data set I have performed the softmax classification on [IRIS data set](https://en.wikipedia.org/wiki/Iris_flower_data_set) using tensor flow. The data set for train and test are provided in csv format and then classification model is built using CNN.
+Finally I got and accuracy of 96%, below are the screen shots
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%208/Documentation/iris_dataset.PNG)
+
+Here are the images of tensorboard for cal tech image data set:
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%208/Documentation/Test_console.PNG)
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%208/Documentation/Test_console.PNG)
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%208/Documentation/bias_graph.PNG)
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%208/Documentation/cross_hist.PNG)
+
+![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%208/Documentation/max_weights.PNG)
+
+
+# OBJECTIVE:
 
 The main objective of these Applications is to develop a 360-degree video, a game which can be viewed through any VR Viewer and uses touch events to interact with the system integrated with Spatial Audio, Head Tracking, User Input Event Handling and a Game and also to deploy an Application in Smart Watch Emulator.
 
