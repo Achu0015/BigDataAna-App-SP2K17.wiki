@@ -21,7 +21,7 @@ Here are the images of tensorboard for cal tech image data set:
 ![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%208/Documentation/max_weights.PNG)
 
 
-# OBJECTIVE:
+## Solution 2:
 
 The main objective of these Applications is to develop a 360-degree video, a game which can be viewed through any VR Viewer and uses touch events to interact with the system integrated with Spatial Audio, Head Tracking, User Input Event Handling and a Game and also to deploy an Application in Smart Watch Emulator.
 
