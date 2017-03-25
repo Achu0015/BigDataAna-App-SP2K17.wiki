@@ -31,3 +31,6 @@ The Tensorboard visualizations can be seen in below screen shots, for Accuracy a
 ![](https://github.com/Achu0015/BigDataAna-App-SP2K17/blob/master/Lab%209/Documentation/loss.PNG)
 
 
+Solution 2:
+
+Tried to implement the conversation app but able to do only upto making conversation as I did in [lab 5 solution 2](https://github.com/Achu0015/BigDataAna-App-SP2K17/wiki/Lab-Assignment-5). I was unable to deploy in Heroku, I'm getting the error of nothing found when I click the deployment URL.
