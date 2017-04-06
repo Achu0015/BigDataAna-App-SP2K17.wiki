@@ -30,7 +30,7 @@ Tensorboard Visualizations such as training, loss, weights etc are shown in belo
 
 The Confusion Matrix is shown below:
 
-Solution 2:
+### Solution 2:
 
 Below are the screen shots for Web application for visual question answering, connected to Tensorflow API,
 
